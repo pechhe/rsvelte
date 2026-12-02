@@ -22,14 +22,14 @@ crate-type = ["rlib"]
 [dependencies]
 compact_str = "0.10"
 memchr = "2.7"
-oxc_allocator = "0.149"
-oxc_ast = "0.149"
-oxc_span = "0.149"
-oxc_syntax = "0.149"
+oxc_allocator = "0.161"
+oxc_ast = "0.161"
+oxc_span = "0.161"
+oxc_syntax = "0.161"
 
 [dev-dependencies]
-oxc_parser = "0.149"
-oxc_ast_visit = "0.149"
+oxc_parser = "0.161"
+oxc_ast_visit = "0.161"
 
 [lints]
 workspace = true
