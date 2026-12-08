@@ -346,12 +346,6 @@ dependencies = [
 ]
 
 [[package]]
-name = "dragonbox_ecma"
-version = "0.1.12"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "fd8e701084c37e7ef62d3f9e453b618130cbc0ef3573847785952a3ac3f746bf"
-
-[[package]]
 name = "either"
 version = "1.16.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -804,8 +798,8 @@ checksum = "1a80800c0488c3a21695ea981a54918fbb37abf04f4d0720c453632255e2ff0e"
 
 [[package]]
 name = "oxc_allocator"
-version = "0.149.0"
-source = "git+https://github.com/oxc-project/oxc?rev=60fa13878c3808413268c462ddadbceaf71c38bb#60fa13878c3808413268c462ddadbceaf71c38bb"
+version = "0.162.0"
+source = "git+https://github.com/oxc-project/oxc?rev=574b02ecbd6084c438b4b07d73afa7cae43c514c#574b02ecbd6084c438b4b07d73afa7cae43c514c"
 dependencies = [
  "allocator-api2",
  "hashbrown 0.17.1",
@@ -817,8 +811,8 @@ dependencies = [
 
 [[package]]
 name = "oxc_ast"
-version = "0.149.0"
-source = "git+https://github.com/oxc-project/oxc?rev=60fa13878c3808413268c462ddadbceaf71c38bb#60fa13878c3808413268c462ddadbceaf71c38bb"
+version = "0.162.0"
+source = "git+https://github.com/oxc-project/oxc?rev=574b02ecbd6084c438b4b07d73afa7cae43c514c#574b02ecbd6084c438b4b07d73afa7cae43c514c"
 dependencies = [
  "bitflags 2.13.0",
  "oxc_allocator",
@@ -834,8 +828,8 @@ dependencies = [
 
 [[package]]
 name = "oxc_ast_macros"
-version = "0.149.0"
-source = "git+https://github.com/oxc-project/oxc?rev=60fa13878c3808413268c462ddadbceaf71c38bb#60fa13878c3808413268c462ddadbceaf71c38bb"
+version = "0.162.0"
+source = "git+https://github.com/oxc-project/oxc?rev=574b02ecbd6084c438b4b07d73afa7cae43c514c#574b02ecbd6084c438b4b07d73afa7cae43c514c"
 dependencies = [
  "phf 0.14.0",
  "proc-macro2",
@@ -845,8 +839,8 @@ dependencies = [
 
 [[package]]
 name = "oxc_ast_visit"
-version = "0.149.0"
-source = "git+https://github.com/oxc-project/oxc?rev=60fa13878c3808413268c462ddadbceaf71c38bb#60fa13878c3808413268c462ddadbceaf71c38bb"
+version = "0.162.0"
+source = "git+https://github.com/oxc-project/oxc?rev=574b02ecbd6084c438b4b07d73afa7cae43c514c#574b02ecbd6084c438b4b07d73afa7cae43c514c"
 dependencies = [
  "oxc_allocator",
  "oxc_ast",
@@ -856,8 +850,8 @@ dependencies = [
 
 [[package]]
 name = "oxc_codegen"
-version = "0.149.0"
-source = "git+https://github.com/oxc-project/oxc?rev=60fa13878c3808413268c462ddadbceaf71c38bb#60fa13878c3808413268c462ddadbceaf71c38bb"
+version = "0.162.0"
+source = "git+https://github.com/oxc-project/oxc?rev=574b02ecbd6084c438b4b07d73afa7cae43c514c#574b02ecbd6084c438b4b07d73afa7cae43c514c"
 dependencies = [
  "bitflags 2.13.0",
  "cow-utils",
@@ -867,7 +861,7 @@ dependencies = [
  "oxc_ecmascript",
  "oxc_index",
  "oxc_semantic",
- "oxc_sourcemap 8.1.2",
+ "oxc_sourcemap 11.0.0",
  "oxc_span",
  "oxc_str",
  "oxc_syntax",
@@ -877,13 +871,13 @@ dependencies = [
 
 [[package]]
 name = "oxc_data_structures"
-version = "0.149.0"
-source = "git+https://github.com/oxc-project/oxc?rev=60fa13878c3808413268c462ddadbceaf71c38bb#60fa13878c3808413268c462ddadbceaf71c38bb"
+version = "0.162.0"
+source = "git+https://github.com/oxc-project/oxc?rev=574b02ecbd6084c438b4b07d73afa7cae43c514c#574b02ecbd6084c438b4b07d73afa7cae43c514c"
 
 [[package]]
 name = "oxc_diagnostics"
-version = "0.149.0"
-source = "git+https://github.com/oxc-project/oxc?rev=60fa13878c3808413268c462ddadbceaf71c38bb#60fa13878c3808413268c462ddadbceaf71c38bb"
+version = "0.162.0"
+source = "git+https://github.com/oxc-project/oxc?rev=574b02ecbd6084c438b4b07d73afa7cae43c514c#574b02ecbd6084c438b4b07d73afa7cae43c514c"
 dependencies = [
  "bytecount",
  "cow-utils",
@@ -899,27 +893,30 @@ dependencies = [
 
 [[package]]
 name = "oxc_ecmascript"
-version = "0.149.0"
-source = "git+https://github.com/oxc-project/oxc?rev=60fa13878c3808413268c462ddadbceaf71c38bb#60fa13878c3808413268c462ddadbceaf71c38bb"
+version = "0.162.0"
+source = "git+https://github.com/oxc-project/oxc?rev=574b02ecbd6084c438b4b07d73afa7cae43c514c#574b02ecbd6084c438b4b07d73afa7cae43c514c"
 dependencies = [
- "dragonbox_ecma",
  "itoa",
+ "memchr",
  "num-bigint",
  "num-traits",
  "oxc_ast",
+ "oxc_ast_visit",
  "oxc_data_structures",
  "oxc_span",
+ "oxc_str",
  "oxc_syntax",
+ "zmij_ecma",
 ]
 
 [[package]]
 name = "oxc_estree"
-version = "0.149.0"
-source = "git+https://github.com/oxc-project/oxc?rev=60fa13878c3808413268c462ddadbceaf71c38bb#60fa13878c3808413268c462ddadbceaf71c38bb"
+version = "0.162.0"
+source = "git+https://github.com/oxc-project/oxc?rev=574b02ecbd6084c438b4b07d73afa7cae43c514c#574b02ecbd6084c438b4b07d73afa7cae43c514c"
 dependencies = [
- "dragonbox_ecma",
  "itoa",
  "oxc_data_structures",
+ "zmij_ecma",
 ]
 
 [[package]]
@@ -935,8 +932,8 @@ dependencies = [
 
 [[package]]
 name = "oxc_parser"
-version = "0.149.0"
-source = "git+https://github.com/oxc-project/oxc?rev=60fa13878c3808413268c462ddadbceaf71c38bb#60fa13878c3808413268c462ddadbceaf71c38bb"
+version = "0.162.0"
+source = "git+https://github.com/oxc-project/oxc?rev=574b02ecbd6084c438b4b07d73afa7cae43c514c#574b02ecbd6084c438b4b07d73afa7cae43c514c"
 dependencies = [
  "bitflags 2.13.0",
  "cow-utils",
@@ -954,16 +951,18 @@ dependencies = [
  "oxc_syntax",
  "rustc-hash",
  "seq-macro",
+ "simdutf8",
 ]
 
 [[package]]
 name = "oxc_regular_expression"
-version = "0.149.0"
-source = "git+https://github.com/oxc-project/oxc?rev=60fa13878c3808413268c462ddadbceaf71c38bb#60fa13878c3808413268c462ddadbceaf71c38bb"
+version = "0.162.0"
+source = "git+https://github.com/oxc-project/oxc?rev=574b02ecbd6084c438b4b07d73afa7cae43c514c#574b02ecbd6084c438b4b07d73afa7cae43c514c"
 dependencies = [
  "bitflags 2.13.0",
  "oxc_allocator",
  "oxc_ast_macros",
+ "oxc_data_structures",
  "oxc_diagnostics",
  "oxc_span",
  "oxc_str",
@@ -974,8 +973,8 @@ dependencies = [
 
 [[package]]
 name = "oxc_semantic"
-version = "0.149.0"
-source = "git+https://github.com/oxc-project/oxc?rev=60fa13878c3808413268c462ddadbceaf71c38bb#60fa13878c3808413268c462ddadbceaf71c38bb"
+version = "0.162.0"
+source = "git+https://github.com/oxc-project/oxc?rev=574b02ecbd6084c438b4b07d73afa7cae43c514c#574b02ecbd6084c438b4b07d73afa7cae43c514c"
 dependencies = [
  "itertools",
  "memchr",
@@ -1009,9 +1008,9 @@ dependencies = [
 
 [[package]]
 name = "oxc_sourcemap"
-version = "8.1.2"
+version = "11.0.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "b415102a94b483bbd76d13e850fe87961197e5795c79a8523ebec5d82025f94f"
+checksum = "a7b84f2c93265466ba1945dc76bde5b54ebd14e160a8f483a84a740b06a8397f"
 dependencies = [
  "base64-simd",
  "json-escape-simd",
@@ -1022,37 +1021,36 @@ dependencies = [
 
 [[package]]
 name = "oxc_span"
-version = "0.149.0"
-source = "git+https://github.com/oxc-project/oxc?rev=60fa13878c3808413268c462ddadbceaf71c38bb#60fa13878c3808413268c462ddadbceaf71c38bb"
+version = "0.162.0"
+source = "git+https://github.com/oxc-project/oxc?rev=574b02ecbd6084c438b4b07d73afa7cae43c514c#574b02ecbd6084c438b4b07d73afa7cae43c514c"
 dependencies = [
- "compact_str",
  "oxc_allocator",
  "oxc_ast_macros",
  "oxc_estree",
- "oxc_str",
  "serde",
 ]
 
 [[package]]
 name = "oxc_str"
-version = "0.149.0"
-source = "git+https://github.com/oxc-project/oxc?rev=60fa13878c3808413268c462ddadbceaf71c38bb#60fa13878c3808413268c462ddadbceaf71c38bb"
+version = "0.162.0"
+source = "git+https://github.com/oxc-project/oxc?rev=574b02ecbd6084c438b4b07d73afa7cae43c514c#574b02ecbd6084c438b4b07d73afa7cae43c514c"
 dependencies = [
  "compact_str",
  "hashbrown 0.17.1",
+ "memchr",
  "oxc_allocator",
  "oxc_estree",
+ "oxc_span",
  "serde",
 ]
 
 [[package]]
 name = "oxc_syntax"
-version = "0.149.0"
-source = "git+https://github.com/oxc-project/oxc?rev=60fa13878c3808413268c462ddadbceaf71c38bb#60fa13878c3808413268c462ddadbceaf71c38bb"
+version = "0.162.0"
+source = "git+https://github.com/oxc-project/oxc?rev=574b02ecbd6084c438b4b07d73afa7cae43c514c#574b02ecbd6084c438b4b07d73afa7cae43c514c"
 dependencies = [
  "bitflags 2.13.0",
  "cow-utils",
- "dragonbox_ecma",
  "nonmax",
  "oxc_allocator",
  "oxc_ast_macros",
@@ -1063,6 +1061,7 @@ dependencies = [
  "phf 0.14.0",
  "serde",
  "unicode-id-start",
+ "zmij_ecma",
 ]
 
 [[package]]
@@ -1548,6 +1547,12 @@ dependencies = [
 ]
 
 [[package]]
+name = "simdutf8"
+version = "0.1.5"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "e3a9fe34e3e7a50316060351f37187a3f546bce95496156754b601a5fa71b76e"
+
+[[package]]
 name = "siphasher"
 version = "1.0.3"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -1991,3 +1996,9 @@ name = "zmij"
 version = "1.0.21"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "b8848ee67ecc8aedbaf3e4122217aff892639231befc6a1b58d29fff4c2cabaa"
+
+[[package]]
+name = "zmij_ecma"
+version = "1.0.23"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "458b3e7a977f14499066b6bdb63d69da30ce337d6c160f077e6c575c82a44db9"

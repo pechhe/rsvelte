@@ -21,15 +21,15 @@ wasm = ["rsvelte_core/wasm-target"]
 
 [dependencies]
 rsvelte_core = { path = "../rsvelte_core", default-features = false }
-oxc_allocator = "0.149"
-oxc_ast = "0.149"
-oxc_ast_visit = "0.149"
-oxc_parser = "0.149"
-oxc_span = "0.149"
-oxc_formatter = { git = "https://github.com/oxc-project/oxc", rev = "60fa13878c3808413268c462ddadbceaf71c38bb" }
-oxc_formatter_core = { git = "https://github.com/oxc-project/oxc", rev = "60fa13878c3808413268c462ddadbceaf71c38bb" }
-oxc_formatter_json = { git = "https://github.com/oxc-project/oxc", rev = "60fa13878c3808413268c462ddadbceaf71c38bb" }
-oxc_formatter_css = { git = "https://github.com/oxc-project/oxc", rev = "60fa13878c3808413268c462ddadbceaf71c38bb" }
+oxc_allocator = "0.162"
+oxc_ast = "0.162"
+oxc_ast_visit = "0.162"
+oxc_parser = "0.162"
+oxc_span = "0.162"
+oxc_formatter = { git = "https://github.com/oxc-project/oxc", rev = "574b02ecbd6084c438b4b07d73afa7cae43c514c" }
+oxc_formatter_core = { git = "https://github.com/oxc-project/oxc", rev = "574b02ecbd6084c438b4b07d73afa7cae43c514c" }
+oxc_formatter_json = { git = "https://github.com/oxc-project/oxc", rev = "574b02ecbd6084c438b4b07d73afa7cae43c514c" }
+oxc_formatter_css = { git = "https://github.com/oxc-project/oxc", rev = "574b02ecbd6084c438b4b07d73afa7cae43c514c" }
 thiserror = "2.0"
 unicode-width = "0.2"
 
